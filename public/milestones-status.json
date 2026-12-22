@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "lastChecked": "2026-12-22T13:32:53.682Z",
-  "feedCount": 534,
+  "lastChecked": "2026-12-22T22:46:00.740Z",
+  "feedCount": 537,
   "feedErrors": [],
   "updates": {
     "starship-orbital-catch": {
       "status": "raggiunto",
       "confidence": "high",
-      "evidence": "SpaceX launches mega rocket, Super Heavy booster caught at Boca Chica - MyRGV.com",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMmVFWnA2OXZHUUtBOUFQd1ZLc3FUQVlwTFd0QlQ5UXZUT2VwaV9sVVFuVUZSX1dtUWhUckxMR1F4RDBlUlE1SW5qN3J1eVdvWXJ5eFMxZHJyQTlmMVp2VXJEWEZ3aXQ2alpndnFtMnc3V1V4S192aTFvUm52emhlNl9rcUdQN3B0OUlrUzhYeXBOYmtxeWhNRWlrcWFTSElDYW5GWWhOMkYtcnZHM3c?oc=5",
-      "detectedAt": "2026-12-22T13:32:53.667Z",
-      "matchedKeyword": "booster caught",
-      "pubDate": "Mon, 21 Dec 2026 22:15:00 GMT"
+      "evidence": "SpaceX’s Starship to land in Texas after successful booster catch - AccuWeather",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEV6SUMzYkFtTjdUa21aOGEyUE16NjU4V0ZYRXJPanJsZGFSZjFrR19sOFlVU3FibHVUUzItaGdvQ051VmVrZk1ia2tEMVNEaENuMk9VWVFDaVA2QzAzTUNSeld1RDI4YzVHWEtySFJHVmZ0WnJka0pzcG53bEwzdE1SMkJlckR3c1BNZ3Z3QzI2OWE4MnFMT2poV1pzZ0lveTFaS1d0dS14cEJDOHVid3JkNDg?oc=5",
+      "detectedAt": "2026-12-22T22:46:00.720Z",
+      "matchedKeyword": "successful booster catch",
+      "pubDate": "Tue, 22 Dec 2026 15:48:44 GMT"
     },
     "starship-refueling": {
       "status": "raggiunto",
@@ -45,7 +45,7 @@
       "confidence": "high",
       "evidence": "Starlink Hits 12 Million Subscribers, V3 Satellites Headed to Operational Orbit - PCMag",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFdQTnl3eVBNX05OZkxGcTlfYUpSMF9mZU9YM0gtQWc5amtwMkozdVlCanNBOVRoYWRHV0FTZ0k2RXRsWXpwWkY1aTJZazlJY3o1MkpzVENEUmRlc0VnTVYtSEcwMVpxTXphSldDN1YzOUYxOHp6aThFc091ek44SUlxVE5sRHd4SGt1SEMxU3ZxZXpmV1BXU0gyM0gxeWNO?oc=5",
-      "detectedAt": "2026-12-22T13:32:53.673Z",
+      "detectedAt": "2026-12-22T22:46:00.729Z",
       "matchedKeyword": "12 million subscribers",
       "pubDate": "Tue, 04 Aug 2026 07:00:00 GMT"
     },
@@ -54,7 +54,7 @@
       "confidence": "medium",
       "evidence": "Airtel Africa Extends Starlink Direct-to-Cell Services to Seychelles - Space in Africa",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdkR5WTBxd3lISkFLbG80ejQyeEVQYkxLb0NBZ0M0NHFraVdNbTBfSXlRVnBBSHlIbkxnSGw1UTZJQnFKaDJqb0lsQ0ZPM0VUOEk5dHpzNTVwQnNvRXJiR09Ja2JPczBqaVZzaVpRQTNKNzctSlptS2ZsMVA0ZlFHNVlSdnIyWmNfaGJJcmJpdnRiRmRZa0ZmdG1KRndjUXhkSDZQT2pQOW44dw?oc=5",
-      "detectedAt": "2026-12-22T13:32:53.674Z",
+      "detectedAt": "2026-12-22T22:46:00.730Z",
       "matchedKeyword": "direct-to-cell",
       "pubDate": "Sun, 20 Dec 2026 09:14:21 GMT"
     },
@@ -71,7 +71,7 @@
       "confidence": "medium",
       "evidence": "The SpaceX xAI Merger Is A Giant Red Flag - Will Lockett – Medium",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTJyWUdkYnFWZTNwcUZmenBONDhMZ1ZGZTkwMmZXcEJldkZmbE5uSkpHbjN6a0xkWGVpaU8xVGFrTG9tbHdrbUtLc2FNWFhLNDlMQUREcXlQNm5rODhWUFdCc0hLWUpEOHBUb05XREhsaE9BVXVmb0pGUG9wSzJ0VzlkYkRWaFQ2Qmc?oc=5",
-      "detectedAt": "2026-12-22T13:32:53.677Z",
+      "detectedAt": "2026-12-22T22:46:00.733Z",
       "matchedKeyword": "spacex xai",
       "pubDate": "Fri, 13 Feb 2026 08:00:00 GMT"
     },
@@ -80,7 +80,7 @@
       "confidence": "medium",
       "evidence": "SpaceX merges with xAI as FCC reviews “Orbital Data Center” satellite filing - TechInformed",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHlEcl96YkxGQVpSR0s4UElJYUs0TG1GLTZKU0JiREI5bWJSRzJjOGpWdGN5cTdOTFc4NkxVeEpYdGp4MjE2eE9kUXF3bU5TdlNDVEllZ0JNVnRQa21fb3oyTVJTcmlJLUJ2Wmh6OUNVU3RNa2NLelUzSzVpX2VPei1zR3dPQzU0d3Z0eDlyMVUwR3FDcjJyNVlNZEYtanFxQ2c?oc=5",
-      "detectedAt": "2026-12-22T13:32:53.678Z",
+      "detectedAt": "2026-12-22T22:46:00.734Z",
       "matchedKeyword": "orbital data center",
       "pubDate": "Wed, 04 Feb 2026 08:00:00 GMT"
     },
@@ -89,7 +89,7 @@
       "confidence": "medium",
       "evidence": "Musk adds another piece to his 'integration puzzle': SpaceXAI launches simultaneously with a new logo! - Moomoo",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQThwbUQtc2pob3hXTEhBY0JqQzExdFNnZFJpeUVhVWRIZThSSmFOQWwwelhHVUJwaEljTlc3NldHMHMwbHdWQzZVT2xxYm4taEt4M2hDcUtjaF92ZHRLRjZOakFiaWtYVW9uanhMQ2ZkSXNWVVpyUEVZeFhlZWlKOUdtRVFURFpMR0Fsb25QNDRjdnlvMWFoVXRydGNaU01TdTVPc1gtRkZwcTBGT0E?oc=5",
-      "detectedAt": "2026-12-22T13:32:53.679Z",
+      "detectedAt": "2026-12-22T22:46:00.735Z",
       "matchedKeyword": "xai launch",
       "pubDate": "Mon, 06 Jul 2026 07:00:00 GMT"
     },
@@ -98,7 +98,7 @@
       "confidence": "high",
       "evidence": "SpaceX Outlines Starlink Mobile Plans in First Earnings Report - Via Satellite",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUnBsVHZDVUpybGppSGktc3F2Qk5aLU8ybFcyUE5NNC1LcWN4WW4wNE0wbUtvYzdmcW1Ua2ZGc3dDb0dFX28tbFNFT08zeGxoS09Gbmo5QzUzYnRNM2pwT3F6aGs0R0ZKazRxYkNTRlZuZWpleGFtUnE3R0RfeTZiUDZfdzN3S01PZFJyYWVFSGcxVjhnT2JYTDkxenNwN3BOOUJ5ODBad0g1XzZaYTRuYXRTZw?oc=5",
-      "detectedAt": "2026-12-22T13:32:53.679Z",
+      "detectedAt": "2026-12-22T22:46:00.736Z",
       "matchedKeyword": "first earnings report",
       "pubDate": "Wed, 05 Aug 2026 07:00:00 GMT"
     },
@@ -121,10 +121,10 @@
   },
   "recentNews": [
     {
-      "title": "SpaceX launches mega rocket, Super Heavy booster caught at Boca Chica - MyRGV.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMmVFWnA2OXZHUUtBOUFQd1ZLc3FUQVlwTFd0QlQ5UXZUT2VwaV9sVVFuVUZSX1dtUWhUckxMR1F4RDBlUlE1SW5qN3J1eVdvWXJ5eFMxZHJyQTlmMVp2VXJEWEZ3aXQ2alpndnFtMnc3V1V4S192aTFvUm52emhlNl9rcUdQN3B0OUlrUzhYeXBOYmtxeWhNRWlrcWFTSElDYW5GWWhOMkYtcnZHM3c?oc=5",
+      "title": "SpaceX’s Starship to land in Texas after successful booster catch - AccuWeather",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEV6SUMzYkFtTjdUa21aOGEyUE16NjU4V0ZYRXJPanJsZGFSZjFrR19sOFlVU3FibHVUUzItaGdvQ051VmVrZk1ia2tEMVNEaENuMk9VWVFDaVA2QzAzTUNSeld1RDI4YzVHWEtySFJHVmZ0WnJka0pzcG53bEwzdE1SMkJlckR3c1BNZ3Z3QzI2OWE4MnFMT2poV1pzZ0lveTFaS1d0dS14cEJDOHVid3JkNDg?oc=5",
       "milestoneId": "starship-orbital-catch",
-      "date": "Mon, 21 Dec 2026 22:15:00 GMT",
+      "date": "Tue, 22 Dec 2026 15:48:44 GMT",
       "source": "Auto-monitor RSS"
     },
     {
