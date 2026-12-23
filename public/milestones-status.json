@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastChecked": "2026-12-23T04:55:48.921Z",
-  "feedCount": 535,
+  "lastChecked": "2026-12-23T13:10:20.491Z",
+  "feedCount": 536,
   "feedErrors": [],
   "updates": {
     "starship-orbital-catch": {
@@ -9,18 +9,18 @@
       "confidence": "high",
       "evidence": "SpaceX’s Starship to land in Texas after successful booster catch - AccuWeather",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEV6SUMzYkFtTjdUa21aOGEyUE16NjU4V0ZYRXJPanJsZGFSZjFrR19sOFlVU3FibHVUUzItaGdvQ051VmVrZk1ia2tEMVNEaENuMk9VWVFDaVA2QzAzTUNSeld1RDI4YzVHWEtySFJHVmZ0WnJka0pzcG53bEwzdE1SMkJlckR3c1BNZ3Z3QzI2OWE4MnFMT2poV1pzZ0lveTFaS1d0dS14cEJDOHVid3JkNDg?oc=5",
-      "detectedAt": "2026-12-23T04:55:48.902Z",
+      "detectedAt": "2026-12-23T13:10:20.476Z",
       "matchedKeyword": "successful booster catch",
       "pubDate": "Tue, 22 Dec 2026 15:48:44 GMT"
     },
     "starship-refueling": {
-      "status": "raggiunto",
-      "confidence": "high",
-      "evidence": "As Starship prepares to fly, orbital refueling may be its biggest threat - Interesting Engineering",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEJKakJENUJRN3ZtVE8zMjA3Sk90R2dJb3RSOFMxcXRaeU15YVNSNVFKWENFdFprQkJaWUdObW10SEtpRVFSVTJYVHVyNHFiM002R1NDWVRCYUIwXzl0ZWsweWNsemZaanlwOXlzZmx4ODE3Zktmd2k4QVl0Z2NKNA?oc=5",
-      "detectedAt": "2026-06-24T11:03:34.393Z",
-      "matchedKeyword": "orbital refueling",
-      "pubDate": "Tue, 27 May 2025 07:00:00 GMT"
+      "status": "in-corso",
+      "confidence": "medium",
+      "evidence": "Space Stocks Slide as Chip Curbs Rattle Tech; Rocket Lab Launches Orbital Refueling Test - BigGo Finance",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pNzhUYmRUWUIyOU02NVpfazRXUGhyUDJUTFVRWmtyZ0lPZFhUX3VNZXRxS0dXVDhqX2tsT01qSXVtdDhnR2Y2QU1PTTBaRkVHdFJndFAzWFpwVjJSNXkwZGFSQ3hOb09aOE9KRVR3cEVVMWNtVHc?oc=5",
+      "detectedAt": "2026-12-23T13:10:20.479Z",
+      "matchedKeyword": "orbital refueling test",
+      "pubDate": "Wed, 23 Dec 2026 08:05:00 GMT"
     },
     "starship-crew": {
       "status": "in-corso",
@@ -45,7 +45,7 @@
       "confidence": "high",
       "evidence": "Starlink Hits 12 Million Subscribers, V3 Satellites Headed to Operational Orbit - PCMag",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFdQTnl3eVBNX05OZkxGcTlfYUpSMF9mZU9YM0gtQWc5amtwMkozdVlCanNBOVRoYWRHV0FTZ0k2RXRsWXpwWkY1aTJZazlJY3o1MkpzVENEUmRlc0VnTVYtSEcwMVpxTXphSldDN1YzOUYxOHp6aThFc091ek44SUlxVE5sRHd4SGt1SEMxU3ZxZXpmV1BXU0gyM0gxeWNO?oc=5",
-      "detectedAt": "2026-12-23T04:55:48.910Z",
+      "detectedAt": "2026-12-23T13:10:20.483Z",
       "matchedKeyword": "12 million subscribers",
       "pubDate": "Tue, 04 Aug 2026 07:00:00 GMT"
     },
@@ -54,7 +54,7 @@
       "confidence": "medium",
       "evidence": "What Starlink Direct-To-Cell Can (And Can't) Actually Do On Your Phone - BGR",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMk1aM1cxMVJvOUR5aVJNRmhxdEpIdmczTnlKc0xHY0E0NXZ4T2hscnYxbWhjcDQ3TzdKMzI4M0U4WDM2cjMyT0JrY2xzU1ZDOUw4Tmc4SUJva05NU1VDbGNlVmY3UklFWUdGX1lBSTlFd2xwVFRYX2JzLW5Hdk8zczBR?oc=5",
-      "detectedAt": "2026-12-23T04:55:48.912Z",
+      "detectedAt": "2026-12-23T13:10:20.484Z",
       "matchedKeyword": "direct-to-cell",
       "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT"
     },
@@ -71,7 +71,7 @@
       "confidence": "medium",
       "evidence": "The SpaceX xAI Merger Is A Giant Red Flag - Will Lockett – Medium",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTJyWUdkYnFWZTNwcUZmenBONDhMZ1ZGZTkwMmZXcEJldkZmbE5uSkpHbjN6a0xkWGVpaU8xVGFrTG9tbHdrbUtLc2FNWFhLNDlMQUREcXlQNm5rODhWUFdCc0hLWUpEOHBUb05XREhsaE9BVXVmb0pGUG9wSzJ0VzlkYkRWaFQ2Qmc?oc=5",
-      "detectedAt": "2026-12-23T04:55:48.915Z",
+      "detectedAt": "2026-12-23T13:10:20.486Z",
       "matchedKeyword": "spacex xai",
       "pubDate": "Fri, 13 Feb 2026 08:00:00 GMT"
     },
@@ -80,7 +80,7 @@
       "confidence": "medium",
       "evidence": "SpaceX merges with xAI as FCC reviews “Orbital Data Center” satellite filing - TechInformed",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHlEcl96YkxGQVpSR0s4UElJYUs0TG1GLTZKU0JiREI5bWJSRzJjOGpWdGN5cTdOTFc4NkxVeEpYdGp4MjE2eE9kUXF3bU5TdlNDVEllZ0JNVnRQa21fb3oyTVJTcmlJLUJ2Wmh6OUNVU3RNa2NLelUzSzVpX2VPei1zR3dPQzU0d3Z0eDlyMVUwR3FDcjJyNVlNZEYtanFxQ2c?oc=5",
-      "detectedAt": "2026-12-23T04:55:48.916Z",
+      "detectedAt": "2026-12-23T13:10:20.487Z",
       "matchedKeyword": "orbital data center",
       "pubDate": "Wed, 04 Feb 2026 08:00:00 GMT"
     },
@@ -89,7 +89,7 @@
       "confidence": "medium",
       "evidence": "Musk adds another piece to his 'integration puzzle': SpaceXAI launches simultaneously with a new logo! - Moomoo",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQThwbUQtc2pob3hXTEhBY0JqQzExdFNnZFJpeUVhVWRIZThSSmFOQWwwelhHVUJwaEljTlc3NldHMHMwbHdWQzZVT2xxYm4taEt4M2hDcUtjaF92ZHRLRjZOakFiaWtYVW9uanhMQ2ZkSXNWVVpyUEVZeFhlZWlKOUdtRVFURFpMR0Fsb25QNDRjdnlvMWFoVXRydGNaU01TdTVPc1gtRkZwcTBGT0E?oc=5",
-      "detectedAt": "2026-12-23T04:55:48.917Z",
+      "detectedAt": "2026-12-23T13:10:20.488Z",
       "matchedKeyword": "xai launch",
       "pubDate": "Mon, 06 Jul 2026 07:00:00 GMT"
     },
@@ -98,7 +98,7 @@
       "confidence": "high",
       "evidence": "SpaceX Outlines Starlink Mobile Plans in First Earnings Report - Via Satellite",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUnBsVHZDVUpybGppSGktc3F2Qk5aLU8ybFcyUE5NNC1LcWN4WW4wNE0wbUtvYzdmcW1Ua2ZGc3dDb0dFX28tbFNFT08zeGxoS09Gbmo5QzUzYnRNM2pwT3F6aGs0R0ZKazRxYkNTRlZuZWpleGFtUnE3R0RfeTZiUDZfdzN3S01PZFJyYWVFSGcxVjhnT2JYTDkxenNwN3BOOUJ5ODBad0g1XzZaYTRuYXRTZw?oc=5",
-      "detectedAt": "2026-12-23T04:55:48.918Z",
+      "detectedAt": "2026-12-23T13:10:20.488Z",
       "matchedKeyword": "first earnings report",
       "pubDate": "Wed, 05 Aug 2026 07:00:00 GMT"
     },
@@ -125,6 +125,13 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEV6SUMzYkFtTjdUa21aOGEyUE16NjU4V0ZYRXJPanJsZGFSZjFrR19sOFlVU3FibHVUUzItaGdvQ051VmVrZk1ia2tEMVNEaENuMk9VWVFDaVA2QzAzTUNSeld1RDI4YzVHWEtySFJHVmZ0WnJka0pzcG53bEwzdE1SMkJlckR3c1BNZ3Z3QzI2OWE4MnFMT2poV1pzZ0lveTFaS1d0dS14cEJDOHVid3JkNDg?oc=5",
       "milestoneId": "starship-orbital-catch",
       "date": "Tue, 22 Dec 2026 15:48:44 GMT",
+      "source": "Auto-monitor RSS"
+    },
+    {
+      "title": "Space Stocks Slide as Chip Curbs Rattle Tech; Rocket Lab Launches Orbital Refueling Test - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pNzhUYmRUWUIyOU02NVpfazRXUGhyUDJUTFVRWmtyZ0lPZFhUX3VNZXRxS0dXVDhqX2tsT01qSXVtdDhnR2Y2QU1PTTBaRkVHdFJndFAzWFpwVjJSNXkwZGFSQ3hOb09aOE9KRVR3cEVVMWNtVHc?oc=5",
+      "milestoneId": "starship-refueling",
+      "date": "Wed, 23 Dec 2026 08:05:00 GMT",
       "source": "Auto-monitor RSS"
     },
     {
