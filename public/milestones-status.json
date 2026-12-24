@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "lastChecked": "2026-12-24T13:18:14.887Z",
-  "feedCount": 536,
+  "lastChecked": "2026-12-24T22:30:46.166Z",
+  "feedCount": 537,
   "feedErrors": [],
   "updates": {
     "starship-orbital-catch": {
       "status": "raggiunto",
       "confidence": "high",
-      "evidence": "Booster caught, spacecraft next: SpaceX nears first Starship double recovery - South China Morning Post",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZGZlb01YYzljOXFfRG5hTlVXRWNWU05DcHlGYy1oTEg3ejgybVJ2OEFuaGw5aWRKc0xjT2RlSlh1WTZaMnRwZ21NZldPUFN5RnhWc1R6QUV0OEsxb2ZGQ2M0Y3FRT1dJMjZKWkhzYms5YnhMQkRPMFVxamZrMHkxUnYtamlwenR6cjZUakgyeThzbXJWcHFydEJ4b1pMdTZxR1NSRzZndkVDMkprU09jS2FQWXNwNnlIMnh0UzNqVjhibnpa0gHEAUFVX3lxTE5UWlQxdlZYNElEWEIwUVdxRjlXaWdZQy0xSnNPWXpGMDMzVGp0TWEyVEt5QlZKeC1hV0xhSUx0VE5UN3pia3FLbnBNV2tCdFpuWVJpVjVsOXk2dk9uaXA1UnRqMElqcElUSGc2bi1jaFZFTGZDT3hkc0x5V1dnd1FBclZuRnJmWFlkel85WlhRb2h3UXZaMnJDczhvNmZYanBKeG5Pemp4dGR2RGdlT1Q4RklFYko4MG83cEJyS0NyeGYwX3Y?oc=5",
-      "detectedAt": "2026-12-24T13:18:14.870Z",
-      "matchedKeyword": "booster caught",
-      "pubDate": "Mon, 21 Dec 2026 21:37:21 GMT"
+      "evidence": "SpaceX’s Starship to land in Texas after successful booster catch - AccuWeather",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEV6SUMzYkFtTjdUa21aOGEyUE16NjU4V0ZYRXJPanJsZGFSZjFrR19sOFlVU3FibHVUUzItaGdvQ051VmVrZk1ia2tEMVNEaENuMk9VWVFDaVA2QzAzTUNSeld1RDI4YzVHWEtySFJHVmZ0WnJka0pzcG53bEwzdE1SMkJlckR3c1BNZ3Z3QzI2OWE4MnFMT2poV1pzZ0lveTFaS1d0dS14cEJDOHVid3JkNDg?oc=5",
+      "detectedAt": "2026-12-24T22:30:46.150Z",
+      "matchedKeyword": "successful booster catch",
+      "pubDate": "Tue, 22 Dec 2026 15:48:44 GMT"
     },
     "starship-refueling": {
       "status": "in-corso",
       "confidence": "medium",
       "evidence": "Space Stocks Slide as Chip Curbs Rattle Tech; Rocket Lab Launches Orbital Refueling Test - BigGo Finance",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pNzhUYmRUWUIyOU02NVpfazRXUGhyUDJUTFVRWmtyZ0lPZFhUX3VNZXRxS0dXVDhqX2tsT01qSXVtdDhnR2Y2QU1PTTBaRkVHdFJndFAzWFpwVjJSNXkwZGFSQ3hOb09aOE9KRVR3cEVVMWNtVHc?oc=5",
-      "detectedAt": "2026-12-24T13:18:14.873Z",
+      "detectedAt": "2026-12-24T22:30:46.153Z",
       "matchedKeyword": "orbital refueling test",
       "pubDate": "Wed, 23 Dec 2026 08:05:00 GMT"
     },
@@ -45,18 +45,18 @@
       "confidence": "high",
       "evidence": "Starlink Hits 12 Million Subscribers, V3 Satellites Headed to Operational Orbit - PCMag",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFdQTnl3eVBNX05OZkxGcTlfYUpSMF9mZU9YM0gtQWc5amtwMkozdVlCanNBOVRoYWRHV0FTZ0k2RXRsWXpwWkY1aTJZazlJY3o1MkpzVENEUmRlc0VnTVYtSEcwMVpxTXphSldDN1YzOUYxOHp6aThFc091ek44SUlxVE5sRHd4SGt1SEMxU3ZxZXpmV1BXU0gyM0gxeWNO?oc=5",
-      "detectedAt": "2026-12-24T13:18:14.877Z",
+      "detectedAt": "2026-12-24T22:30:46.157Z",
       "matchedKeyword": "12 million subscribers",
       "pubDate": "Tue, 04 Aug 2026 07:00:00 GMT"
     },
     "starlink-d2c": {
       "status": "in-corso",
       "confidence": "medium",
-      "evidence": "What Starlink Direct-To-Cell Can (And Can't) Actually Do On Your Phone - BGR",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMk1aM1cxMVJvOUR5aVJNRmhxdEpIdmczTnlKc0xHY0E0NXZ4T2hscnYxbWhjcDQ3TzdKMzI4M0U4WDM2cjMyT0JrY2xzU1ZDOUw4Tmc4SUJva05NU1VDbGNlVmY3UklFWUdGX1lBSTlFd2xwVFRYX2JzLW5Hdk8zczBR?oc=5",
-      "detectedAt": "2026-12-24T13:18:14.878Z",
+      "evidence": "Airtel Africa Extends Starlink Direct-to-Cell Services to Seychelles - Space in Africa",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdkR5WTBxd3lISkFLbG80ejQyeEVQYkxLb0NBZ0M0NHFraVdNbTBfSXlRVnBBSHlIbkxnSGw1UTZJQnFKaDJqb0lsQ0ZPM0VUOEk5dHpzNTVwQnNvRXJiR09Ja2JPczBqaVZzaVpRQTNKNzctSlptS2ZsMVA0ZlFHNVlSdnIyWmNfaGJJcmJpdnRiRmRZa0ZmdG1KRndjUXhkSDZQT2pQOW44dw?oc=5",
+      "detectedAt": "2026-12-24T22:30:46.158Z",
       "matchedKeyword": "direct-to-cell",
-      "pubDate": "Fri, 16 Oct 2026 07:00:00 GMT"
+      "pubDate": "Sun, 20 Dec 2026 09:14:21 GMT"
     },
     "starlink-profitable": {
       "status": "non-iniziato",
@@ -69,9 +69,9 @@
     "xai-official": {
       "status": "in-corso",
       "confidence": "medium",
-      "evidence": "The SpaceX xAI Merger Is A Giant Red Flag - Will Lockett – Medium",
+      "evidence": "The SpaceX xAI Merger Is A Giant Red Flag - Medium",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTJyWUdkYnFWZTNwcUZmenBONDhMZ1ZGZTkwMmZXcEJldkZmbE5uSkpHbjN6a0xkWGVpaU8xVGFrTG9tbHdrbUtLc2FNWFhLNDlMQUREcXlQNm5rODhWUFdCc0hLWUpEOHBUb05XREhsaE9BVXVmb0pGUG9wSzJ0VzlkYkRWaFQ2Qmc?oc=5",
-      "detectedAt": "2026-12-24T13:18:14.881Z",
+      "detectedAt": "2026-12-24T22:30:46.160Z",
       "matchedKeyword": "spacex xai",
       "pubDate": "Fri, 13 Feb 2026 08:00:00 GMT"
     },
@@ -80,7 +80,7 @@
       "confidence": "medium",
       "evidence": "SpaceX merges with xAI as FCC reviews “Orbital Data Center” satellite filing - TechInformed",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHlEcl96YkxGQVpSR0s4UElJYUs0TG1GLTZKU0JiREI5bWJSRzJjOGpWdGN5cTdOTFc4NkxVeEpYdGp4MjE2eE9kUXF3bU5TdlNDVEllZ0JNVnRQa21fb3oyTVJTcmlJLUJ2Wmh6OUNVU3RNa2NLelUzSzVpX2VPei1zR3dPQzU0d3Z0eDlyMVUwR3FDcjJyNVlNZEYtanFxQ2c?oc=5",
-      "detectedAt": "2026-12-24T13:18:14.882Z",
+      "detectedAt": "2026-12-24T22:30:46.161Z",
       "matchedKeyword": "orbital data center",
       "pubDate": "Wed, 04 Feb 2026 08:00:00 GMT"
     },
@@ -89,7 +89,7 @@
       "confidence": "medium",
       "evidence": "Musk adds another piece to his 'integration puzzle': SpaceXAI launches simultaneously with a new logo! - Moomoo",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQThwbUQtc2pob3hXTEhBY0JqQzExdFNnZFJpeUVhVWRIZThSSmFOQWwwelhHVUJwaEljTlc3NldHMHMwbHdWQzZVT2xxYm4taEt4M2hDcUtjaF92ZHRLRjZOakFiaWtYVW9uanhMQ2ZkSXNWVVpyUEVZeFhlZWlKOUdtRVFURFpMR0Fsb25QNDRjdnlvMWFoVXRydGNaU01TdTVPc1gtRkZwcTBGT0E?oc=5",
-      "detectedAt": "2026-12-24T13:18:14.883Z",
+      "detectedAt": "2026-12-24T22:30:46.162Z",
       "matchedKeyword": "xai launch",
       "pubDate": "Mon, 06 Jul 2026 07:00:00 GMT"
     },
@@ -98,7 +98,7 @@
       "confidence": "high",
       "evidence": "SpaceX Outlines Starlink Mobile Plans in First Earnings Report - Via Satellite",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUnBsVHZDVUpybGppSGktc3F2Qk5aLU8ybFcyUE5NNC1LcWN4WW4wNE0wbUtvYzdmcW1Ua2ZGc3dDb0dFX28tbFNFT08zeGxoS09Gbmo5QzUzYnRNM2pwT3F6aGs0R0ZKazRxYkNTRlZuZWpleGFtUnE3R0RfeTZiUDZfdzN3S01PZFJyYWVFSGcxVjhnT2JYTDkxenNwN3BOOUJ5ODBad0g1XzZaYTRuYXRTZw?oc=5",
-      "detectedAt": "2026-12-24T13:18:14.884Z",
+      "detectedAt": "2026-12-24T22:30:46.163Z",
       "matchedKeyword": "first earnings report",
       "pubDate": "Wed, 05 Aug 2026 07:00:00 GMT"
     },
@@ -121,10 +121,10 @@
   },
   "recentNews": [
     {
-      "title": "Booster caught, spacecraft next: SpaceX nears first Starship double recovery - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZGZlb01YYzljOXFfRG5hTlVXRWNWU05DcHlGYy1oTEg3ejgybVJ2OEFuaGw5aWRKc0xjT2RlSlh1WTZaMnRwZ21NZldPUFN5RnhWc1R6QUV0OEsxb2ZGQ2M0Y3FRT1dJMjZKWkhzYms5YnhMQkRPMFVxamZrMHkxUnYtamlwenR6cjZUakgyeThzbXJWcHFydEJ4b1pMdTZxR1NSRzZndkVDMkprU09jS2FQWXNwNnlIMnh0UzNqVjhibnpa0gHEAUFVX3lxTE5UWlQxdlZYNElEWEIwUVdxRjlXaWdZQy0xSnNPWXpGMDMzVGp0TWEyVEt5QlZKeC1hV0xhSUx0VE5UN3pia3FLbnBNV2tCdFpuWVJpVjVsOXk2dk9uaXA1UnRqMElqcElUSGc2bi1jaFZFTGZDT3hkc0x5V1dnd1FBclZuRnJmWFlkel85WlhRb2h3UXZaMnJDczhvNmZYanBKeG5Pemp4dGR2RGdlT1Q4RklFYko4MG83cEJyS0NyeGYwX3Y?oc=5",
+      "title": "SpaceX’s Starship to land in Texas after successful booster catch - AccuWeather",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEV6SUMzYkFtTjdUa21aOGEyUE16NjU4V0ZYRXJPanJsZGFSZjFrR19sOFlVU3FibHVUUzItaGdvQ051VmVrZk1ia2tEMVNEaENuMk9VWVFDaVA2QzAzTUNSeld1RDI4YzVHWEtySFJHVmZ0WnJka0pzcG53bEwzdE1SMkJlckR3c1BNZ3Z3QzI2OWE4MnFMT2poV1pzZ0lveTFaS1d0dS14cEJDOHVid3JkNDg?oc=5",
       "milestoneId": "starship-orbital-catch",
-      "date": "Mon, 21 Dec 2026 21:37:21 GMT",
+      "date": "Tue, 22 Dec 2026 15:48:44 GMT",
       "source": "Auto-monitor RSS"
     },
     {
@@ -142,14 +142,14 @@
       "source": "Auto-monitor RSS"
     },
     {
-      "title": "What Starlink Direct-To-Cell Can (And Can't) Actually Do On Your Phone - BGR",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMk1aM1cxMVJvOUR5aVJNRmhxdEpIdmczTnlKc0xHY0E0NXZ4T2hscnYxbWhjcDQ3TzdKMzI4M0U4WDM2cjMyT0JrY2xzU1ZDOUw4Tmc4SUJva05NU1VDbGNlVmY3UklFWUdGX1lBSTlFd2xwVFRYX2JzLW5Hdk8zczBR?oc=5",
+      "title": "Airtel Africa Extends Starlink Direct-to-Cell Services to Seychelles - Space in Africa",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdkR5WTBxd3lISkFLbG80ejQyeEVQYkxLb0NBZ0M0NHFraVdNbTBfSXlRVnBBSHlIbkxnSGw1UTZJQnFKaDJqb0lsQ0ZPM0VUOEk5dHpzNTVwQnNvRXJiR09Ja2JPczBqaVZzaVpRQTNKNzctSlptS2ZsMVA0ZlFHNVlSdnIyWmNfaGJJcmJpdnRiRmRZa0ZmdG1KRndjUXhkSDZQT2pQOW44dw?oc=5",
       "milestoneId": "starlink-d2c",
-      "date": "Fri, 16 Oct 2026 07:00:00 GMT",
+      "date": "Sun, 20 Dec 2026 09:14:21 GMT",
       "source": "Auto-monitor RSS"
     },
     {
-      "title": "The SpaceX xAI Merger Is A Giant Red Flag - Will Lockett – Medium",
+      "title": "The SpaceX xAI Merger Is A Giant Red Flag - Medium",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTJyWUdkYnFWZTNwcUZmenBONDhMZ1ZGZTkwMmZXcEJldkZmbE5uSkpHbjN6a0xkWGVpaU8xVGFrTG9tbHdrbUtLc2FNWFhLNDlMQUREcXlQNm5rODhWUFdCc0hLWUpEOHBUb05XREhsaE9BVXVmb0pGUG9wSzJ0VzlkYkRWaFQ2Qmc?oc=5",
       "milestoneId": "xai-official",
       "date": "Fri, 13 Feb 2026 08:00:00 GMT",
