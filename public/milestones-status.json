@@ -1,40 +1,15 @@
 {
   "version": 1,
-  "lastChecked": "2027-01-01T23:17:54.297Z",
-  "feedCount": 0,
-  "feedErrors": [
-    {
-      "feed": "https://news.google.com/rss/search?q=SpaceX+Starship+booster+catch&hl=en-US&gl=US&ceid=US:en",
-      "error": "Feed https://news.google.com/rss/search?q=SpaceX+Starship+booster+catch&hl=en-US&gl=US&ceid=US:en: HTTP 503"
-    },
-    {
-      "feed": "https://news.google.com/rss/search?q=SpaceX+Starship+orbital+refueling&hl=en-US&gl=US&ceid=US:en",
-      "error": "Feed https://news.google.com/rss/search?q=SpaceX+Starship+orbital+refueling&hl=en-US&gl=US&ceid=US:en: HTTP 503"
-    },
-    {
-      "feed": "https://news.google.com/rss/search?q=Starlink+subscribers+million&hl=en-US&gl=US&ceid=US:en",
-      "error": "Feed https://news.google.com/rss/search?q=Starlink+subscribers+million&hl=en-US&gl=US&ceid=US:en: HTTP 503"
-    },
-    {
-      "feed": "https://news.google.com/rss/search?q=Starlink+direct+to+cell&hl=en-US&gl=US&ceid=US:en",
-      "error": "Feed https://news.google.com/rss/search?q=Starlink+direct+to+cell&hl=en-US&gl=US&ceid=US:en: HTTP 503"
-    },
-    {
-      "feed": "https://news.google.com/rss/search?q=SpaceX+xAI+integration&hl=en-US&gl=US&ceid=US:en",
-      "error": "Feed https://news.google.com/rss/search?q=SpaceX+xAI+integration&hl=en-US&gl=US&ceid=US:en: HTTP 503"
-    },
-    {
-      "feed": "https://news.google.com/rss/search?q=SpaceX+IPO+earnings+report&hl=en-US&gl=US&ceid=US:en",
-      "error": "Feed https://news.google.com/rss/search?q=SpaceX+IPO+earnings+report&hl=en-US&gl=US&ceid=US:en: HTTP 503"
-    }
-  ],
+  "lastChecked": "2027-01-02T04:59:09.495Z",
+  "feedCount": 550,
+  "feedErrors": [],
   "updates": {
     "starship-orbital-catch": {
       "status": "raggiunto",
       "confidence": "high",
       "evidence": "‘We Caught the Booster!:’ Elon Musk Celebrates SpaceX’s Starship Milestone as It Eyes Historic Double Catch - Yahoo Tech",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTNDMVJqRTVSMGFiZnhGZkFwS3RqQV80MEQ2c0pZcTdPdzlqT3h5akd2WEFYM05URzJrVG5IUy1Lb1VwbEg2ZW1fTm92OGJPZU5qMG1mZHBNZExBLXFndnA1OVR6RHNkWHBjdHJ0NGxsQUVHZUJ4WkxFdExDRFNtQ3ZKUGdzRVIzbC1USFpNNkF6Z1kz?oc=5",
-      "detectedAt": "2027-01-01T14:34:09.647Z",
+      "detectedAt": "2027-01-02T04:59:09.480Z",
       "matchedKeyword": "caught the booster",
       "pubDate": "Sun, 27 Dec 2026 11:45:06 GMT"
     },
@@ -43,18 +18,18 @@
       "confidence": "medium",
       "evidence": "Space Stocks Slide as Chip Curbs Rattle Tech; Rocket Lab Launches Orbital Refueling Test - BigGo Finance",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pNzhUYmRUWUIyOU02NVpfazRXUGhyUDJUTFVRWmtyZ0lPZFhUX3VNZXRxS0dXVDhqX2tsT01qSXVtdDhnR2Y2QU1PTTBaRkVHdFJndFAzWFpwVjJSNXkwZGFSQ3hOb09aOE9KRVR3cEVVMWNtVHc?oc=5",
-      "detectedAt": "2027-01-01T14:34:09.649Z",
+      "detectedAt": "2027-01-02T04:59:09.483Z",
       "matchedKeyword": "orbital refueling test",
       "pubDate": "Wed, 23 Dec 2026 08:05:00 GMT"
     },
     "starship-crew": {
       "status": "in-corso",
       "confidence": "medium",
-      "evidence": "What’s next for NASA? NASA pivots to orbital testing for Artemis III - R&amp;D World",
-      "evidenceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTE9SZkUyd3daWm81SmVyUm8weWtCSkdOelFTOTNCYVUzcFZKYXhVeUdQN3RnaTF2QlJVc01jelFvbGNKbS00UWFQQkxWbHZza2IwbUdJYldpUzltZG5aQlNHY1pNUDFFTXd5NjR6MzJOTlA5dl9ERzVISktWTXJIeDFDNGg0azhSU3dOaGdhZE9xOGxWUW80V2N6M25nc2dxX1ZrOGpNMzl2Mm0xcHBybEdPajlhRjBxcVFPTU9VY1lUb3ZjNEE?oc=5",
-      "detectedAt": "2027-01-01T14:34:09.651Z",
+      "evidence": "2027 Space Missions: 12 to Watch, Artemis III First - shattered.io",
+      "evidenceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnNCMDhjWHRILUFSZGhtRUZNRS1pWTBmb01mTjd0U0FRRHJwRHRuQ2RXWTJmVkltNkI5OHh2VkYtcDRwbURmZ01BaVF3bjZjMDVlTE9nbnpreXdNaWFPd1V5MlZFS1JoOWFrUzZQaW94dEctdTFTWXhTamw0c1BpZ3JqdUgybTR6?oc=5",
+      "detectedAt": "2027-01-02T04:59:09.485Z",
       "matchedKeyword": "artemis iii",
-      "pubDate": "Thu, 16 Apr 2026 07:00:00 GMT"
+      "pubDate": "Sat, 02 Jan 2027 01:15:58 GMT"
     },
     "starship-cadence": {
       "status": "raggiunto",
@@ -70,7 +45,7 @@
       "confidence": "high",
       "evidence": "Starlink Hits 12 Million Subscribers, V3 Satellites Headed to Operational Orbit - PCMag",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFdQTnl3eVBNX05OZkxGcTlfYUpSMF9mZU9YM0gtQWc5amtwMkozdVlCanNBOVRoYWRHV0FTZ0k2RXRsWXpwWkY1aTJZazlJY3o1MkpzVENEUmRlc0VnTVYtSEcwMVpxTXphSldDN1YzOUYxOHp6aThFc091ek44SUlxVE5sRHd4SGt1SEMxU3ZxZXpmV1BXU0gyM0gxeWNO?oc=5",
-      "detectedAt": "2027-01-01T14:34:09.652Z",
+      "detectedAt": "2027-01-02T04:59:09.486Z",
       "matchedKeyword": "12 million subscribers",
       "pubDate": "Tue, 04 Aug 2026 07:00:00 GMT"
     },
@@ -79,7 +54,7 @@
       "confidence": "medium",
       "evidence": "Beeline Kazakhstan Launches Starlink Direct-To-Cell Service For 11.8 Million Users - Retail News Asia",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUlNzazJLQUUxQU9vSWZ5Z2hGU0p2Yktxcm1xUmRwMzRSYTgtXzJRRktwNUFkaVV0SDBtQUs4aThBWGpIUTk1SGhOVzBPY2hpTnFwcjd2TDRJR2lXcFBZMWNxLWtfbG1HV1FZbFVsVnpTZ3ZHTFlzdHlRRG9BTDZ2Rkxhb1NfSDljZ3BhQWZWUURIelQtLUlkempqLUxqcGJwVFh6Vzh3OWRqZw?oc=5",
-      "detectedAt": "2027-01-01T14:34:09.653Z",
+      "detectedAt": "2027-01-02T04:59:09.487Z",
       "matchedKeyword": "direct-to-cell",
       "pubDate": "Mon, 05 Oct 2026 07:00:00 GMT"
     },
@@ -96,7 +71,7 @@
       "confidence": "medium",
       "evidence": "The SpaceX xAI Merger Is A Giant Red Flag - Medium",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTJyWUdkYnFWZTNwcUZmenBONDhMZ1ZGZTkwMmZXcEJldkZmbE5uSkpHbjN6a0xkWGVpaU8xVGFrTG9tbHdrbUtLc2FNWFhLNDlMQUREcXlQNm5rODhWUFdCc0hLWUpEOHBUb05XREhsaE9BVXVmb0pGUG9wSzJ0VzlkYkRWaFQ2Qmc?oc=5",
-      "detectedAt": "2027-01-01T14:34:09.655Z",
+      "detectedAt": "2027-01-02T04:59:09.489Z",
       "matchedKeyword": "spacex xai",
       "pubDate": "Fri, 13 Feb 2026 08:00:00 GMT"
     },
@@ -105,7 +80,7 @@
       "confidence": "medium",
       "evidence": "SpaceX merges with xAI as FCC reviews “Orbital Data Center” satellite filing - TechInformed",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHlEcl96YkxGQVpSR0s4UElJYUs0TG1GLTZKU0JiREI5bWJSRzJjOGpWdGN5cTdOTFc4NkxVeEpYdGp4MjE2eE9kUXF3bU5TdlNDVEllZ0JNVnRQa21fb3oyTVJTcmlJLUJ2Wmh6OUNVU3RNa2NLelUzSzVpX2VPei1zR3dPQzU0d3Z0eDlyMVUwR3FDcjJyNVlNZEYtanFxQ2c?oc=5",
-      "detectedAt": "2027-01-01T14:34:09.656Z",
+      "detectedAt": "2027-01-02T04:59:09.490Z",
       "matchedKeyword": "orbital data center",
       "pubDate": "Wed, 04 Feb 2026 08:00:00 GMT"
     },
@@ -114,7 +89,7 @@
       "confidence": "medium",
       "evidence": "Musk adds another piece to his 'integration puzzle': SpaceXAI launches simultaneously with a new logo! - Moomoo",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQThwbUQtc2pob3hXTEhBY0JqQzExdFNnZFJpeUVhVWRIZThSSmFOQWwwelhHVUJwaEljTlc3NldHMHMwbHdWQzZVT2xxYm4taEt4M2hDcUtjaF92ZHRLRjZOakFiaWtYVW9uanhMQ2ZkSXNWVVpyUEVZeFhlZWlKOUdtRVFURFpMR0Fsb25QNDRjdnlvMWFoVXRydGNaU01TdTVPc1gtRkZwcTBGT0E?oc=5",
-      "detectedAt": "2027-01-01T14:34:09.657Z",
+      "detectedAt": "2027-01-02T04:59:09.491Z",
       "matchedKeyword": "xai launch",
       "pubDate": "Mon, 06 Jul 2026 07:00:00 GMT"
     },
@@ -123,7 +98,7 @@
       "confidence": "high",
       "evidence": "SpaceX Outlines Starlink Mobile Plans in First Earnings Report - Via Satellite",
       "evidenceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUnBsVHZDVUpybGppSGktc3F2Qk5aLU8ybFcyUE5NNC1LcWN4WW4wNE0wbUtvYzdmcW1Ua2ZGc3dDb0dFX28tbFNFT08zeGxoS09Gbmo5QzUzYnRNM2pwT3F6aGs0R0ZKazRxYkNTRlZuZWpleGFtUnE3R0RfeTZiUDZfdzN3S01PZFJyYWVFSGcxVjhnT2JYTDkxenNwN3BOOUJ5ODBad0g1XzZaYTRuYXRTZw?oc=5",
-      "detectedAt": "2027-01-01T14:34:09.657Z",
+      "detectedAt": "2027-01-02T04:59:09.492Z",
       "matchedKeyword": "first earnings report",
       "pubDate": "Wed, 05 Aug 2026 07:00:00 GMT"
     },
@@ -144,5 +119,69 @@
       "matchedKeyword": null
     }
   },
-  "recentNews": []
+  "recentNews": [
+    {
+      "title": "‘We Caught the Booster!:’ Elon Musk Celebrates SpaceX’s Starship Milestone as It Eyes Historic Double Catch - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTNDMVJqRTVSMGFiZnhGZkFwS3RqQV80MEQ2c0pZcTdPdzlqT3h5akd2WEFYM05URzJrVG5IUy1Lb1VwbEg2ZW1fTm92OGJPZU5qMG1mZHBNZExBLXFndnA1OVR6RHNkWHBjdHJ0NGxsQUVHZUJ4WkxFdExDRFNtQ3ZKUGdzRVIzbC1USFpNNkF6Z1kz?oc=5",
+      "milestoneId": "starship-orbital-catch",
+      "date": "Sun, 27 Dec 2026 11:45:06 GMT",
+      "source": "Auto-monitor RSS"
+    },
+    {
+      "title": "Space Stocks Slide as Chip Curbs Rattle Tech; Rocket Lab Launches Orbital Refueling Test - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pNzhUYmRUWUIyOU02NVpfazRXUGhyUDJUTFVRWmtyZ0lPZFhUX3VNZXRxS0dXVDhqX2tsT01qSXVtdDhnR2Y2QU1PTTBaRkVHdFJndFAzWFpwVjJSNXkwZGFSQ3hOb09aOE9KRVR3cEVVMWNtVHc?oc=5",
+      "milestoneId": "starship-refueling",
+      "date": "Wed, 23 Dec 2026 08:05:00 GMT",
+      "source": "Auto-monitor RSS"
+    },
+    {
+      "title": "2027 Space Missions: 12 to Watch, Artemis III First - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnNCMDhjWHRILUFSZGhtRUZNRS1pWTBmb01mTjd0U0FRRHJwRHRuQ2RXWTJmVkltNkI5OHh2VkYtcDRwbURmZ01BaVF3bjZjMDVlTE9nbnpreXdNaWFPd1V5MlZFS1JoOWFrUzZQaW94dEctdTFTWXhTamw0c1BpZ3JqdUgybTR6?oc=5",
+      "milestoneId": "starship-crew",
+      "date": "Sat, 02 Jan 2027 01:15:58 GMT",
+      "source": "Auto-monitor RSS"
+    },
+    {
+      "title": "Starlink Hits 12 Million Subscribers, V3 Satellites Headed to Operational Orbit - PCMag",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcFdQTnl3eVBNX05OZkxGcTlfYUpSMF9mZU9YM0gtQWc5amtwMkozdVlCanNBOVRoYWRHV0FTZ0k2RXRsWXpwWkY1aTJZazlJY3o1MkpzVENEUmRlc0VnTVYtSEcwMVpxTXphSldDN1YzOUYxOHp6aThFc091ek44SUlxVE5sRHd4SGt1SEMxU3ZxZXpmV1BXU0gyM0gxeWNO?oc=5",
+      "milestoneId": "starlink-subscribers",
+      "date": "Tue, 04 Aug 2026 07:00:00 GMT",
+      "source": "Auto-monitor RSS"
+    },
+    {
+      "title": "Beeline Kazakhstan Launches Starlink Direct-To-Cell Service For 11.8 Million Users - Retail News Asia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUlNzazJLQUUxQU9vSWZ5Z2hGU0p2Yktxcm1xUmRwMzRSYTgtXzJRRktwNUFkaVV0SDBtQUs4aThBWGpIUTk1SGhOVzBPY2hpTnFwcjd2TDRJR2lXcFBZMWNxLWtfbG1HV1FZbFVsVnpTZ3ZHTFlzdHlRRG9BTDZ2Rkxhb1NfSDljZ3BhQWZWUURIelQtLUlkempqLUxqcGJwVFh6Vzh3OWRqZw?oc=5",
+      "milestoneId": "starlink-d2c",
+      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "source": "Auto-monitor RSS"
+    },
+    {
+      "title": "The SpaceX xAI Merger Is A Giant Red Flag - Medium",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTJyWUdkYnFWZTNwcUZmenBONDhMZ1ZGZTkwMmZXcEJldkZmbE5uSkpHbjN6a0xkWGVpaU8xVGFrTG9tbHdrbUtLc2FNWFhLNDlMQUREcXlQNm5rODhWUFdCc0hLWUpEOHBUb05XREhsaE9BVXVmb0pGUG9wSzJ0VzlkYkRWaFQ2Qmc?oc=5",
+      "milestoneId": "xai-official",
+      "date": "Fri, 13 Feb 2026 08:00:00 GMT",
+      "source": "Auto-monitor RSS"
+    },
+    {
+      "title": "SpaceX merges with xAI as FCC reviews “Orbital Data Center” satellite filing - TechInformed",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHlEcl96YkxGQVpSR0s4UElJYUs0TG1GLTZKU0JiREI5bWJSRzJjOGpWdGN5cTdOTFc4NkxVeEpYdGp4MjE2eE9kUXF3bU5TdlNDVEllZ0JNVnRQa21fb3oyTVJTcmlJLUJ2Wmh6OUNVU3RNa2NLelUzSzVpX2VPei1zR3dPQzU0d3Z0eDlyMVUwR3FDcjJyNVlNZEYtanFxQ2c?oc=5",
+      "milestoneId": "xai-orbital-compute",
+      "date": "Wed, 04 Feb 2026 08:00:00 GMT",
+      "source": "Auto-monitor RSS"
+    },
+    {
+      "title": "Musk adds another piece to his 'integration puzzle': SpaceXAI launches simultaneously with a new logo! - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQThwbUQtc2pob3hXTEhBY0JqQzExdFNnZFJpeUVhVWRIZThSSmFOQWwwelhHVUJwaEljTlc3NldHMHMwbHdWQzZVT2xxYm4taEt4M2hDcUtjaF92ZHRLRjZOakFiaWtYVW9uanhMQ2ZkSXNWVVpyUEVZeFhlZWlKOUdtRVFURFpMR0Fsb25QNDRjdnlvMWFoVXRydGNaU01TdTVPc1gtRkZwcTBGT0E?oc=5",
+      "milestoneId": "xai-starship-launch",
+      "date": "Mon, 06 Jul 2026 07:00:00 GMT",
+      "source": "Auto-monitor RSS"
+    },
+    {
+      "title": "SpaceX Outlines Starlink Mobile Plans in First Earnings Report - Via Satellite",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUnBsVHZDVUpybGppSGktc3F2Qk5aLU8ybFcyUE5NNC1LcWN4WW4wNE0wbUtvYzdmcW1Ua2ZGc3dDb0dFX28tbFNFT08zeGxoS09Gbmo5QzUzYnRNM2pwT3F6aGs0R0ZKazRxYkNTRlZuZWpleGFtUnE3R0RfeTZiUDZfdzN3S01PZFJyYWVFSGcxVjhnT2JYTDkxenNwN3BOOUJ5ODBad0g1XzZaYTRuYXRTZw?oc=5",
+      "milestoneId": "fin-earnings",
+      "date": "Wed, 05 Aug 2026 07:00:00 GMT",
+      "source": "Auto-monitor RSS"
+    }
+  ]
 }
